@@ -3,14 +3,4 @@ Final version should include a Web interface.
 
 Clasess could be something like:
 
-                                        +--------+
-                                        |Board   |
-+--------------+      +----------+      +--------+
-|  Main        |      | Engine   |------| some?  |
-+--------------+------+----------+      +--------+
-|  Engine      |      | Board    |      +---------+
-+--------------+      | Player   |------| Player  |
-                      +----------+      +---------+
-                                        | play    |
-                                        | action  |
-                                        +---------+
+![Class proposal](http://i.imgur.com/NdErVO5.png)
