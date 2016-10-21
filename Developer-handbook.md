@@ -1,5 +1,6 @@
 ##Required environment
 All development will be done in Java 1.8 (or greater) so proper SDK must be installed.
+
 [Java 8 SDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 GitHub is used for source control. [Download Git](https://git-scm.com/downloads)
@@ -10,6 +11,7 @@ Gradle is used for build automation. [Download Gradle](https://gradle.org/gradle
 
 ##Seting up local repositor
 After installing Git the repository should be cloned.
+
 `git clone https://github.com/hundarogborn/TicTacToe.git`
 
 
