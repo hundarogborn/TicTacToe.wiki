@@ -2,10 +2,10 @@
 All development is done in Java 1.8 (or greater) so SDK must be installed.
 [Java 8 SDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
-GitHub is used for source control. [Download Git](https://git-scm.com/downloads)
+GitHub is used for source control. [Download Git](https://git-scm.com/downloads) - 
 [Git instructions in Icelandic](https://github.com/gaui/git)
 
-Gradle is used for build automation. [Download Gradle](https://gradle.org/gradle-download/)
+Gradle is used for build automation. [Download Gradle](https://gradle.org/gradle-download/) - 
 [Quick intro to Gradle](https://github.com/joningis/hugb_hello_world)
 
 ##Seting up local repositor
